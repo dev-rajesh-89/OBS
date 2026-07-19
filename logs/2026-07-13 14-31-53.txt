@@ -1,0 +1,283 @@
+14:31:53.085: CPU Name: 11th Gen Intel(R) Core(TM) i3-1115G4 @ 3.00GHz
+14:31:53.085: CPU Speed: 2995MHz
+14:31:53.085: Physical Cores: 2, Logical Cores: 4
+14:31:53.085: Physical Memory: 7932MB Total, 3857MB Free
+14:31:53.085: Windows Version: 10.0 Build 26200 (release: 25H2; revision: 6584; 64-bit)
+14:31:53.085: Running as administrator: false
+14:31:53.085: Windows 10/11 Gaming Features:
+14:31:53.085: 	Game DVR: On
+14:31:53.085: 	Game Mode: Probably On (no reg key set)
+14:31:53.086: Sec. Software Status:
+14:31:53.087: 	Microsoft Defender Antivirus: enabled (AV)
+14:31:53.087: 	Windows Firewall: enabled (FW)
+14:31:53.091: Current Date/Time: 2026-07-13, 14:31:53
+14:31:53.091: Browser Hardware Acceleration: true
+14:31:53.091: Hide OBS windows from screen capture: false
+14:31:53.091: Qt Version: 6.8.3 (runtime), 6.8.3 (compiled)
+14:31:53.091: Portable mode: false
+14:31:53.151: OBS 32.1.2 (64-bit, windows)
+14:31:53.151: ---------------------------------
+14:31:53.188: ---------------------------------
+14:31:53.188: audio settings reset:
+14:31:53.188: 	samples per sec: 48000
+14:31:53.188: 	speakers:        2
+14:31:53.188: 	max buffering:   960 milliseconds
+14:31:53.188: 	buffering type:  dynamically increasing
+14:31:53.192: ---------------------------------
+14:31:53.192: Initializing D3D11...
+14:31:53.192: Available Video Adapters: 
+14:31:53.196: 	Adapter 0: Intel(R) UHD Graphics
+14:31:53.196: 	  Dedicated VRAM: 134217728 (0.1 GiB)
+14:31:53.196: 	  Shared VRAM:    4158976000 (3.9 GiB)
+14:31:53.196: 	  PCI ID:         8086:9a78
+14:31:53.196: 	  HAGS Status:    Disabled (Default: No, Driver status: Experimental)
+14:31:53.197: 	  Driver Version: 31.0.101.4824
+14:31:53.197: 	  output 0:
+14:31:53.197: 	    name=
+14:31:53.197: 	    pos={0, 0}
+14:31:53.197: 	    size={1920, 1080}
+14:31:53.197: 	    attached=true
+14:31:53.197: 	    refresh=60
+14:31:53.197: 	    bits_per_color=6
+14:31:53.197: 	    space=RGB_FULL_G22_NONE_P709
+14:31:53.197: 	    primaries=[r=(0.589844, 0.349609), g=(0.330078, 0.554688), b=(0.153320, 0.119141), wp=(0.313477, 0.329102)]
+14:31:53.197: 	    relative_gamut_area=[709=0.666619, P3=0.491412, 2020=0.352555]
+14:31:53.197: 	    sdr_white_nits=80
+14:31:53.197: 	    nit_range=[min=0.500000, max=270.000000, max_full_frame=270.000000]
+14:31:53.197: 	    dpi=120 (125%)
+14:31:53.197: 	    id=\\?\DISPLAY#BOE094A#4&1a144e3d&0&UID8388688#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7}
+14:31:53.197: 	    alt_id=\\.\DISPLAY1
+14:31:53.198: Loading up D3D11 on adapter Intel(R) UHD Graphics (0)
+14:31:53.224: D3D11 loaded successfully, feature level used: b000
+14:31:53.224: DXGI increase maximum frame latency success
+14:31:53.304: ---------------------------------
+14:31:53.304: video settings reset:
+14:31:53.304: 	base resolution:   1080x1920
+14:31:53.304: 	output resolution: 1080x1920
+14:31:53.304: 	downscale filter:  Bicubic
+14:31:53.304: 	fps:               30/1
+14:31:53.304: 	format:            NV12
+14:31:53.304: 	YUV mode:          Rec. 709/Partial
+14:31:53.304: NV12 texture support enabled
+14:31:53.304: P010 texture support not available
+14:31:53.306: Audio monitoring device:
+14:31:53.306: 	name: Default
+14:31:53.306: 	id: default
+14:31:53.310: ---------------------------------
+14:31:53.312: No AJA devices found, skipping loading AJA UI plugin
+14:31:53.312: Failed to initialize module 'aja-output-ui.dll'
+14:31:53.313: No AJA devices found, skipping loading AJA plugin
+14:31:53.313: Failed to initialize module 'aja.dll'
+14:31:53.314: Skipping module '../../obs-plugins/64bit/chrome_elf.dll', not an OBS plugin
+14:31:53.315: [CoreAudio encoder]: CoreAudio AAC encoder not installed on the system or couldn't be loaded
+14:31:53.316: Failed to load 'en-US' text for module: 'decklink-captions.dll'
+14:31:53.317: Failed to load 'en-US' text for module: 'decklink-output-ui.dll'
+14:31:53.320: A DeckLink iterator could not be created.  The DeckLink drivers may not be installed
+14:31:53.320: Failed to initialize module 'decklink.dll'
+14:31:53.328: Skipping module '../../obs-plugins/64bit/libcef.dll', not an OBS plugin
+14:31:53.328: Skipping module '../../obs-plugins/64bit/libEGL.dll', not an OBS plugin
+14:31:53.328: Skipping module '../../obs-plugins/64bit/libGLESv2.dll', not an OBS plugin
+14:31:53.329: [NVIDIA Audio Effects:] NVIDIA denoiser disabled, redistributable not found or could not be loaded.
+14:31:53.329: Failed to get NVVideoEffects.dll version info size
+14:31:53.329: [NVIDIA VIDEO FX]: FX disabled, redistributable not found or could not be loaded.
+14:31:53.349: [obs-browser]: Version 2.26.8
+14:31:53.349: [obs-browser]: CEF Version 127.0.6533.120 (runtime), 127.145.7+g2b7d20b+chromium-127.0.6533.120 (compiled)
+14:31:53.355: LoadLibrary failed for 'nvEncodeAPI64.dll': The specified module could not be found.
+14:31:53.355:  (126)
+14:31:53.355: NVENC not supported
+14:31:53.355: Failed to initialize module 'obs-nvenc.dll'
+14:31:53.723: [obs-websocket] [obs_module_load] you can haz websockets (Version: 5.7.3 | RPC Version: 1)
+14:31:53.723: [obs-websocket] [obs_module_load] Qt version (compile-time): 6.8.3 | Qt version (run-time): 6.8.3
+14:31:53.723: [obs-websocket] [obs_module_load] Linked ASIO Version: 103200
+14:31:53.732: [obs-websocket] [obs_module_load] Module loaded.
+14:31:53.738: [vlc-video]: Couldn't find VLC installation, VLC video source disabled
+14:31:53.753: ---------------------------------
+14:31:53.753:   Loaded Modules:
+14:31:53.753:     win-wasapi.dll
+14:31:53.753:     win-dshow.dll
+14:31:53.753:     win-capture.dll
+14:31:53.753:     vlc-video.dll
+14:31:53.753:     text-freetype2.dll
+14:31:53.753:     rtmp-services.dll
+14:31:53.753:     obs-x264.dll
+14:31:53.753:     obs-websocket.dll
+14:31:53.753:     obs-webrtc.dll
+14:31:53.753:     obs-vst.dll
+14:31:53.753:     obs-transitions.dll
+14:31:53.753:     obs-text.dll
+14:31:53.753:     obs-qsv11.dll
+14:31:53.753:     obs-outputs.dll
+14:31:53.753:     obs-filters.dll
+14:31:53.753:     obs-ffmpeg.dll
+14:31:53.753:     obs-browser.dll
+14:31:53.753:     nv-filters.dll
+14:31:53.753:     image-source.dll
+14:31:53.753:     frontend-tools.dll
+14:31:53.753:     decklink-output-ui.dll
+14:31:53.753:     decklink-captions.dll
+14:31:53.753:     coreaudio-encoder.dll
+14:31:53.753: ---------------------------------
+14:31:53.754: ---------------------------------
+14:31:53.754: Available Encoders:
+14:31:53.754:   Video Encoders:
+14:31:53.754: 	- ffmpeg_svt_av1 (SVT-AV1)
+14:31:53.754: 	- ffmpeg_aom_av1 (AOM AV1)
+14:31:53.754: 	- obs_qsv11_v2 (QuickSync H.264)
+14:31:53.754: 	- obs_qsv11_hevc (QuickSync HEVC)
+14:31:53.754: 	- obs_x264 (x264)
+14:31:53.754:   Audio Encoders:
+14:31:53.754: 	- ffmpeg_aac (FFmpeg AAC)
+14:31:53.754: 	- ffmpeg_opus (FFmpeg Opus)
+14:31:53.754: 	- ffmpeg_pcm_s16le (FFmpeg PCM (16-bit))
+14:31:53.754: 	- ffmpeg_pcm_s24le (FFmpeg PCM (24-bit))
+14:31:53.754: 	- ffmpeg_pcm_f32le (FFmpeg PCM (32-bit float))
+14:31:53.754: 	- ffmpeg_alac (FFmpeg ALAC (24-bit))
+14:31:53.754: 	- ffmpeg_flac (FFmpeg FLAC (16-bit))
+14:31:53.754: ==== Startup complete ===============================================
+14:31:53.811: All scene data cleared
+14:31:53.811: ------------------------------------------------
+14:31:53.814: Device for 'Audio Output Capture' source Desktop Audio is also used for audio monitoring.
+14:31:53.814: Deduplication logic is being applied to all monitored sources.
+14:31:53.814: [win-wasapi: 'Desktop Audio'] update settings:
+14:31:53.814: 	device id: default
+14:31:53.814: 	use device timing: 1
+14:31:53.815: [Loaded global audio device]: 'Desktop Audio'
+14:31:53.815: [win-wasapi: 'Mic/Aux'] update settings:
+14:31:53.815: 	device id: default
+14:31:53.815: 	use device timing: 0
+14:31:53.815: [Loaded global audio device]: 'Mic/Aux'
+14:31:53.818: Switched to scene 'Scene'
+14:31:53.818: ------------------------------------------------
+14:31:53.818: Loaded scenes:
+14:31:53.818: - scene 'Scene':
+14:31:53.818:     - source: 'Browser' (browser_source)
+14:31:53.818: ------------------------------------------------
+14:31:53.844: Device for 'Audio Output Capture' source Desktop Audio is also used for audio monitoring.
+14:31:53.844: Deduplication logic is being applied to all monitored sources.
+14:31:54.110: WASAPI: Device 'Microphone Array (Intel® Smart Sound Technology for Digital Microphones)' [48000 Hz] initialized (source: Mic/Aux)
+14:31:54.131: WASAPI: Device 'Speaker (Realtek High Definition Audio)' [48000 Hz] initialized (source: Desktop Audio)
+14:37:34.560: >>> new qsv encoder
+14:37:34.560: [qsv encoder: 'advanced_video_recording'] settings:
+14:37:34.560: 	codec:          H.264
+14:37:34.560: 	rate_control:   CBR
+14:37:34.560: 	target_bitrate: 6000
+14:37:34.560: 	Lookahead Depth:60
+14:37:34.560: 	target_usage:   TU7
+14:37:34.560: 	profile:        main
+14:37:34.560: 	keyint:         2
+14:37:34.560: 	latency:        normal
+14:37:34.560: 	b-frames:       3
+14:37:34.560: 	fps_num:        30
+14:37:34.560: 	fps_den:        1
+14:37:34.560: 	width:          1080
+14:37:34.560: 	height:         1920
+14:37:34.560: [qsv encoder: 'advanced_video_recording'] debug info:
+14:37:35.119: 	surf:           Texture
+14:37:35.783: 	m_nSurfNum:     12
+14:37:35.788: 	m_nTaskPool:    4
+14:37:35.788: 	major:          2
+14:37:35.788: 	minor:          9
+14:37:35.788: ---------------------------------
+14:37:35.789: [FFmpeg aac encoder: 'Track1'] bitrate: 160, channels: 2, channel_layout: stereo, track: 1
+14:37:35.789: 
+14:37:35.822: ==== Recording Start ===============================================
+14:37:35.822: [mp4 output: 'adv_file_output'] Writing Hybrid MP4/MOV file 'C:/Users/Rajesh/Videos/2026-07-13 14-37-34.mp4'...
+14:37:52.511: [mp4 muxer: 'adv_file_output'] Flushing final fragment...
+14:37:52.512: [mp4 muxer: 'adv_file_output'] Number of fragments: 9
+14:37:52.512: [mp4 muxer: 'adv_file_output'] Full moov size: 10 KiB
+14:37:52.512: [mp4 muxer: 'adv_file_output'] Final mdat size: 11220 KiB
+14:37:52.512: Output 'adv_file_output': stopping
+14:37:52.512: Output 'adv_file_output': Total frames output: 491
+14:37:52.512: Output 'adv_file_output': Total drawn frames: 501
+14:37:52.512: [mp4 output: 'adv_file_output'] Waiting for file writer to finish...
+14:37:52.518: ==== Recording Stop ================================================
+14:37:52.519: [mp4 output: 'adv_file_output'] File output complete. Finalization took 7 ms.
+14:39:26.818: ==== Shutting down ==================================================
+14:39:26.856: Deduplication logic stopped.
+14:39:26.856: WASAPI: Device 'Speaker (Realtek High Definition Audio)' Terminated
+14:39:26.865: WASAPI: Device 'Microphone Array (Intel® Smart Sound Technology for Digital Microphones)' Terminated
+14:39:26.931: Tried to sort VolumeControl for 'Mic/Aux' but source is null
+14:39:26.932: All scene data cleared
+14:39:26.932: ------------------------------------------------
+14:39:26.957: Tried to call obs_frontend_remove_event_callback with no callbacks!
+14:39:27.024: [obs-websocket] [obs_module_unload] Shutting down...
+14:39:27.024: Tried to call obs_frontend_remove_event_callback with no callbacks!
+14:39:27.025: [obs-websocket] [obs_module_unload] Finished shutting down.
+14:39:27.189: [Scripting] Total detached callbacks: 0
+14:39:27.189: Freeing OBS context data
+14:39:27.215: == Profiler Results =============================
+14:39:27.215: run_program_init: 971.936 ms
+14:39:27.215:  ┣OBSApp::AppInit: 28.589 ms
+14:39:27.215:  ┃ ┗OBSApp::InitLocale: 1.345 ms
+14:39:27.215:  ┗OBSApp::OBSInit: 909.942 ms
+14:39:27.215:    ┣obs_startup: 6.363 ms
+14:39:27.215:    ┗OBSBasic::OBSInit: 811.541 ms
+14:39:27.215:      ┣OBSBasic::InitBasicConfig: 5.691 ms
+14:39:27.215:      ┣OBSBasic::ResetAudio: 0.288 ms
+14:39:27.215:      ┣OBSBasic::ResetVideo: 117.265 ms
+14:39:27.215:      ┃ ┗obs_init_graphics: 115.078 ms
+14:39:27.215:      ┃   ┗shader compilation: 75.28 ms
+14:39:27.215:      ┣OBSBasic::InitOBSCallbacks: 0.008 ms
+14:39:27.215:      ┣OBSBasic::InitHotkeys: 0.032 ms
+14:39:27.215:      ┣obs_load_all_modules2: 443.385 ms
+14:39:27.215:      ┃ ┣obs_init_module(aja-output-ui.dll): 0.198 ms
+14:39:27.215:      ┃ ┣obs_init_module(aja.dll): 0.135 ms
+14:39:27.215:      ┃ ┣obs_init_module(coreaudio-encoder.dll): 0.911 ms
+14:39:27.215:      ┃ ┣obs_init_module(decklink-captions.dll): 0 ms
+14:39:27.215:      ┃ ┣obs_init_module(decklink-output-ui.dll): 0 ms
+14:39:27.215:      ┃ ┣obs_init_module(decklink.dll): 1.521 ms
+14:39:27.215:      ┃ ┣obs_init_module(frontend-tools.dll): 3.84 ms
+14:39:27.215:      ┃ ┣obs_init_module(image-source.dll): 0.009 ms
+14:39:27.215:      ┃ ┣obs_init_module(nv-filters.dll): 0.571 ms
+14:39:27.215:      ┃ ┣obs_init_module(obs-browser.dll): 0.526 ms
+14:39:27.215:      ┃ ┣obs_init_module(obs-ffmpeg.dll): 0.564 ms
+14:39:27.215:      ┃ ┣obs_init_module(obs-filters.dll): 0.06 ms
+14:39:27.215:      ┃ ┣obs_init_module(obs-nvenc.dll): 0.387 ms
+14:39:27.215:      ┃ ┃ ┗nvenc_check: 0.377 ms
+14:39:27.215:      ┃ ┣obs_init_module(obs-outputs.dll): 0.012 ms
+14:39:27.215:      ┃ ┣obs_init_module(obs-qsv11.dll): 356.601 ms
+14:39:27.215:      ┃ ┣obs_init_module(obs-text.dll): 0.569 ms
+14:39:27.215:      ┃ ┣obs_init_module(obs-transitions.dll): 0.01 ms
+14:39:27.215:      ┃ ┣obs_init_module(obs-vst.dll): 0.007 ms
+14:39:27.215:      ┃ ┣obs_init_module(obs-webrtc.dll): 0.013 ms
+14:39:27.215:      ┃ ┣obs_init_module(obs-websocket.dll): 8.685 ms
+14:39:27.215:      ┃ ┣obs_init_module(obs-x264.dll): 0.002 ms
+14:39:27.215:      ┃ ┣obs_init_module(rtmp-services.dll): 1.54 ms
+14:39:27.215:      ┃ ┣obs_init_module(text-freetype2.dll): 0.142 ms
+14:39:27.215:      ┃ ┣obs_init_module(vlc-video.dll): 0.074 ms
+14:39:27.215:      ┃ ┣obs_init_module(win-capture.dll): 2.558 ms
+14:39:27.215:      ┃ ┣obs_init_module(win-dshow.dll): 2.805 ms
+14:39:27.215:      ┃ ┣obs_init_module(win-wasapi.dll): 2.073 ms
+14:39:27.215:      ┃ ┗reset_win32_symbol_paths: 0.335 ms
+14:39:27.215:      ┣OBSBasic::InitService: 2.708 ms
+14:39:27.215:      ┣OBSBasic::ResetOutputs: 0.564 ms
+14:39:27.215:      ┣OBSBasic::CreateHotkeys: 0.06 ms
+14:39:27.215:      ┣OBSBasic::InitPrimitives: 0.117 ms
+14:39:27.215:      ┗OBSBasic::Load: 61.556 ms
+14:39:27.215: obs_hotkey_thread(25 ms): min=0.005 ms, median=0.033 ms, max=876.063 ms, 99th percentile=0.852 ms, 99.9073% below 25 ms
+14:39:27.215: audio_thread(Audio): min=0.003 ms, median=0.159 ms, max=848.436 ms, 99th percentile=4.431 ms
+14:39:27.215:  ┗receive_audio: min=0.004 ms, median=0.296 ms, max=8.303 ms, 99th percentile=0.881 ms, 0.0370423 calls per parent call
+14:39:27.215:    ┣buffer_audio: min=0.001 ms, median=0.004 ms, max=0.1 ms, 99th percentile=0.012 ms
+14:39:27.215:    ┗do_encode: min=0.107 ms, median=0.282 ms, max=8.292 ms, 99th percentile=0.851 ms
+14:39:27.215:      ┣encode(Track1): min=0.102 ms, median=0.23 ms, max=0.829 ms, 99th percentile=0.55 ms
+14:39:27.215:      ┗send_packet: min=0.002 ms, median=0.034 ms, max=7.903 ms, 99th percentile=0.411 ms
+14:39:27.215: obs_graphics_thread(33.3333 ms): min=0.104 ms, median=2.614 ms, max=863.862 ms, 99th percentile=25.806 ms, 99.2332% below 33.333 ms
+14:39:27.216:  ┣tick_sources: min=0.002 ms, median=0.033 ms, max=48.111 ms, 99th percentile=0.364 ms
+14:39:27.216:  ┣output_frame: min=0.092 ms, median=1.312 ms, max=850.195 ms, 99th percentile=14.381 ms
+14:39:27.216:  ┃ ┗gs_context(video->graphics): min=0.092 ms, median=1.305 ms, max=850.142 ms, 99th percentile=13.727 ms
+14:39:27.216:  ┃   ┣render_video: min=0.014 ms, median=0.196 ms, max=436.149 ms, 99th percentile=7.967 ms
+14:39:27.216:  ┃   ┃ ┣render_main_texture: min=0.008 ms, median=0.168 ms, max=436.14 ms, 99th percentile=5.549 ms
+14:39:27.216:  ┃   ┃ ┣render_convert_texture: min=0.027 ms, median=0.106 ms, max=1.57 ms, 99th percentile=0.65 ms, 0.0422986 calls per parent call
+14:39:27.216:  ┃   ┃ ┗output_gpu_encoders: min=0 ms, median=0.21 ms, max=3.275 ms, 99th percentile=1.927 ms, 0.0422986 calls per parent call
+14:39:27.216:  ┃   ┗gs_flush: min=0.018 ms, median=0.937 ms, max=850.077 ms, 99th percentile=8.805 ms
+14:39:27.216:  ┗render_displays: min=0 ms, median=0.98 ms, max=335.934 ms, 99th percentile=12.254 ms
+14:39:27.216: obs_gpu_encode_thread(33.3333 ms): min=0.52 ms, median=1.353 ms, max=15.506 ms, 99th percentile=4.841 ms, 100% below 33.333 ms
+14:39:27.216:  ┣gpu_encode_frame: min=0.503 ms, median=1.284 ms, max=8.164 ms, 99th percentile=4.766 ms
+14:39:27.216:  ┗send_packet: min=0.003 ms, median=0.017 ms, max=10.769 ms, 99th percentile=0.742 ms
+14:39:27.216: =================================================
+14:39:27.216: == Profiler Time Between Calls ==================
+14:39:27.216: obs_hotkey_thread(25 ms): min=23.421 ms, median=25.608 ms, max=50041.8 ms, 41.1776% within ±2% of 25 ms (0.960392% lower, 57.862% higher)
+14:39:27.216: obs_graphics_thread(33.3333 ms): min=0.328 ms, median=33.333 ms, max=50042.7 ms, 89.3739% within ±2% of 33.333 ms (5.14873% lower, 5.47737% higher)
+14:39:27.216: obs_gpu_encode_thread(33.3333 ms): min=24.97 ms, median=33.231 ms, max=41.541 ms, 19.2385% within ±2% of 33.333 ms (41.6834% lower, 39.0782% higher)
+14:39:27.216: =================================================
+14:39:27.472: Number of memory leaks: 0

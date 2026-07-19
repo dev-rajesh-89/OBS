@@ -1,0 +1,446 @@
+12:48:58.388: CPU Name: 11th Gen Intel(R) Core(TM) i3-1115G4 @ 3.00GHz
+12:48:58.388: CPU Speed: 2995MHz
+12:48:58.388: Physical Cores: 2, Logical Cores: 4
+12:48:58.388: Physical Memory: 7932MB Total, 1763MB Free
+12:48:58.389: Windows Version: 10.0 Build 26200 (release: 25H2; revision: 8875; 64-bit)
+12:48:58.389: Running as administrator: false
+12:48:58.389: Windows 10/11 Gaming Features:
+12:48:58.389: 	Game DVR: On
+12:48:58.389: 	Game Mode: Probably On (no reg key set)
+12:48:58.393: Sec. Software Status:
+12:48:58.395: 	Microsoft Defender Antivirus: enabled (AV)
+12:48:58.396: 	Windows Firewall: enabled (FW)
+12:48:58.407: Current Date/Time: 2026-07-19, 12:48:58
+12:48:58.407: Browser Hardware Acceleration: true
+12:48:58.407: Hide OBS windows from screen capture: false
+12:48:58.407: Qt Version: 6.8.3 (runtime), 6.8.3 (compiled)
+12:48:58.407: Portable mode: false
+12:48:59.557: OBS 32.1.2 (64-bit, windows)
+12:48:59.557: ---------------------------------
+12:48:59.792: ---------------------------------
+12:48:59.792: audio settings reset:
+12:48:59.792: 	samples per sec: 48000
+12:48:59.792: 	speakers:        2
+12:48:59.792: 	max buffering:   960 milliseconds
+12:48:59.792: 	buffering type:  dynamically increasing
+12:48:59.857: ---------------------------------
+12:48:59.857: Initializing D3D11...
+12:48:59.857: Available Video Adapters: 
+12:48:59.872: 	Adapter 0: Intel(R) UHD Graphics
+12:48:59.872: 	  Dedicated VRAM: 134217728 (0.1 GiB)
+12:48:59.872: 	  Shared VRAM:    4158976000 (3.9 GiB)
+12:48:59.872: 	  PCI ID:         8086:9a78
+12:48:59.872: 	  HAGS Status:    Disabled (Default: No, Driver status: Experimental)
+12:48:59.876: 	  Driver Version: 31.0.101.4502
+12:48:59.878: 	  output 0:
+12:48:59.878: 	    name=
+12:48:59.878: 	    pos={0, 0}
+12:48:59.878: 	    size={1920, 1080}
+12:48:59.878: 	    attached=true
+12:48:59.878: 	    refresh=60
+12:48:59.878: 	    bits_per_color=6
+12:48:59.878: 	    space=RGB_FULL_G22_NONE_P709
+12:48:59.878: 	    primaries=[r=(0.589844, 0.349609), g=(0.330078, 0.554688), b=(0.153320, 0.119141), wp=(0.313477, 0.329102)]
+12:48:59.878: 	    relative_gamut_area=[709=0.666619, P3=0.491412, 2020=0.352555]
+12:48:59.878: 	    sdr_white_nits=80
+12:48:59.878: 	    nit_range=[min=0.500000, max=270.000000, max_full_frame=270.000000]
+12:48:59.878: 	    dpi=120 (125%)
+12:48:59.878: 	    id=\\?\DISPLAY#BOE094A#4&1a144e3d&0&UID8388688#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7}
+12:48:59.878: 	    alt_id=\\.\DISPLAY1
+12:48:59.882: Loading up D3D11 on adapter Intel(R) UHD Graphics (0)
+12:49:00.076: D3D11 loaded successfully, feature level used: b000
+12:49:00.076: DXGI increase maximum frame latency success
+12:49:00.472: ---------------------------------
+12:49:00.472: video settings reset:
+12:49:00.472: 	base resolution:   1080x1920
+12:49:00.472: 	output resolution: 1080x1920
+12:49:00.472: 	downscale filter:  Bicubic
+12:49:00.472: 	fps:               30/1
+12:49:00.472: 	format:            NV12
+12:49:00.472: 	YUV mode:          Rec. 709/Partial
+12:49:00.472: NV12 texture support enabled
+12:49:00.472: P010 texture support not available
+12:49:00.482: Audio monitoring device:
+12:49:00.482: 	name: Default
+12:49:00.482: 	id: default
+12:49:00.495: ---------------------------------
+12:49:00.631: No AJA devices found, skipping loading AJA UI plugin
+12:49:00.631: Failed to initialize module 'aja-output-ui.dll'
+12:49:00.766: No AJA devices found, skipping loading AJA plugin
+12:49:00.766: Failed to initialize module 'aja.dll'
+12:49:00.769: Skipping module '../../obs-plugins/64bit/chrome_elf.dll', not an OBS plugin
+12:49:00.851: [CoreAudio encoder]: CoreAudio AAC encoder not installed on the system or couldn't be loaded
+12:49:00.917: Failed to load 'en-US' text for module: 'decklink-captions.dll'
+12:49:00.998: Failed to load 'en-US' text for module: 'decklink-output-ui.dll'
+12:49:01.079: A DeckLink iterator could not be created.  The DeckLink drivers may not be installed
+12:49:01.079: Failed to initialize module 'decklink.dll'
+12:49:01.354: Skipping module '../../obs-plugins/64bit/libcef.dll', not an OBS plugin
+12:49:01.355: Skipping module '../../obs-plugins/64bit/libEGL.dll', not an OBS plugin
+12:49:01.355: Skipping module '../../obs-plugins/64bit/libGLESv2.dll', not an OBS plugin
+12:49:01.422: [NVIDIA Audio Effects:] NVIDIA denoiser disabled, redistributable not found or could not be loaded.
+12:49:01.423: Failed to get NVVideoEffects.dll version info size
+12:49:01.424: [NVIDIA VIDEO FX]: FX disabled, redistributable not found or could not be loaded.
+12:49:01.553: [obs-browser]: Version 2.26.8
+12:49:01.553: [obs-browser]: CEF Version 127.0.6533.120 (runtime), 127.145.7+g2b7d20b+chromium-127.0.6533.120 (compiled)
+12:49:01.816: LoadLibrary failed for 'nvEncodeAPI64.dll': The specified module could not be found.
+12:49:01.816:  (126)
+12:49:01.816: NVENC not supported
+12:49:01.816: Failed to initialize module 'obs-nvenc.dll'
+12:49:03.955: [obs-websocket] [obs_module_load] you can haz websockets (Version: 5.7.3 | RPC Version: 1)
+12:49:03.955: [obs-websocket] [obs_module_load] Qt version (compile-time): 6.8.3 | Qt version (run-time): 6.8.3
+12:49:03.955: [obs-websocket] [obs_module_load] Linked ASIO Version: 103200
+12:49:03.997: [obs-websocket] [obs_module_load] Module loaded.
+12:49:04.396: [vlc-video]: Couldn't find VLC installation, VLC video source disabled
+12:49:04.756: ---------------------------------
+12:49:04.756:   Loaded Modules:
+12:49:04.756:     win-wasapi.dll
+12:49:04.756:     win-dshow.dll
+12:49:04.756:     win-capture.dll
+12:49:04.756:     vlc-video.dll
+12:49:04.756:     text-freetype2.dll
+12:49:04.756:     rtmp-services.dll
+12:49:04.756:     obs-x264.dll
+12:49:04.756:     obs-websocket.dll
+12:49:04.756:     obs-webrtc.dll
+12:49:04.756:     obs-vst.dll
+12:49:04.756:     obs-transitions.dll
+12:49:04.756:     obs-text.dll
+12:49:04.756:     obs-qsv11.dll
+12:49:04.756:     obs-outputs.dll
+12:49:04.756:     obs-filters.dll
+12:49:04.756:     obs-ffmpeg.dll
+12:49:04.757:     obs-browser.dll
+12:49:04.757:     nv-filters.dll
+12:49:04.757:     image-source.dll
+12:49:04.757:     frontend-tools.dll
+12:49:04.757:     decklink-output-ui.dll
+12:49:04.757:     decklink-captions.dll
+12:49:04.757:     coreaudio-encoder.dll
+12:49:04.757: ---------------------------------
+12:49:04.758: ---------------------------------
+12:49:04.758: Available Encoders:
+12:49:04.758:   Video Encoders:
+12:49:04.758: 	- ffmpeg_svt_av1 (SVT-AV1)
+12:49:04.758: 	- ffmpeg_aom_av1 (AOM AV1)
+12:49:04.758: 	- obs_qsv11_v2 (QuickSync H.264)
+12:49:04.758: 	- obs_qsv11_hevc (QuickSync HEVC)
+12:49:04.758: 	- obs_x264 (x264)
+12:49:04.758:   Audio Encoders:
+12:49:04.758: 	- ffmpeg_aac (FFmpeg AAC)
+12:49:04.758: 	- ffmpeg_opus (FFmpeg Opus)
+12:49:04.758: 	- ffmpeg_pcm_s16le (FFmpeg PCM (16-bit))
+12:49:04.758: 	- ffmpeg_pcm_s24le (FFmpeg PCM (24-bit))
+12:49:04.758: 	- ffmpeg_pcm_f32le (FFmpeg PCM (32-bit float))
+12:49:04.758: 	- ffmpeg_alac (FFmpeg ALAC (24-bit))
+12:49:04.758: 	- ffmpeg_flac (FFmpeg FLAC (16-bit))
+12:49:04.758: ==== Startup complete ===============================================
+12:49:04.851: All scene data cleared
+12:49:04.851: ------------------------------------------------
+12:49:04.870: Device for 'Audio Output Capture' source Desktop Audio is also used for audio monitoring.
+12:49:04.870: Deduplication logic is being applied to all monitored sources.
+12:49:04.870: [win-wasapi: 'Desktop Audio'] update settings:
+12:49:04.870: 	device id: default
+12:49:04.870: 	use device timing: 1
+12:49:04.871: [Loaded global audio device]: 'Desktop Audio'
+12:49:04.871: [win-wasapi: 'Mic/Aux'] update settings:
+12:49:04.871: 	device id: default
+12:49:04.871: 	use device timing: 0
+12:49:04.871: [Loaded global audio device]: 'Mic/Aux'
+12:49:04.945: Device for 'Audio Output Capture' source Desktop Audio is also used for audio monitoring.
+12:49:04.945: Deduplication logic is being applied to all monitored sources.
+12:49:04.948: Switched to scene 'Scene'
+12:49:04.949: ------------------------------------------------
+12:49:04.949: Loaded scenes:
+12:49:04.949: - scene 'Scene':
+12:49:04.949:     - source: 'Browser' (browser_source)
+12:49:04.949: ------------------------------------------------
+12:49:04.986: WASAPI: Device 'Speaker (Realtek(R) Audio)' [48000 Hz] initialized (source: Desktop Audio)
+12:49:05.413: WASAPI: Device 'Microphone Array (Intel® Smart Sound Technology for Digital Microphones)' [48000 Hz] initialized (source: Mic/Aux)
+12:49:47.947: >>> new qsv encoder
+12:49:47.947: [qsv encoder: 'advanced_video_recording'] settings:
+12:49:47.947: 	codec:          H.264
+12:49:47.947: 	rate_control:   CBR
+12:49:47.948: 	target_bitrate: 6000
+12:49:47.948: 	Lookahead Depth:60
+12:49:47.948: 	target_usage:   TU7
+12:49:47.948: 	profile:        main
+12:49:47.948: 	keyint:         2
+12:49:47.948: 	latency:        normal
+12:49:47.948: 	b-frames:       3
+12:49:47.948: 	fps_num:        30
+12:49:47.948: 	fps_den:        1
+12:49:47.948: 	width:          1080
+12:49:47.948: 	height:         1920
+12:49:47.948: [qsv encoder: 'advanced_video_recording'] debug info:
+12:49:49.446: 	surf:           Texture
+12:49:51.316: 	m_nSurfNum:     12
+12:49:51.365: 	m_nTaskPool:    4
+12:49:51.365: 	major:          2
+12:49:51.365: 	minor:          9
+12:49:51.365: ---------------------------------
+12:49:51.367: [FFmpeg aac encoder: 'Track1'] bitrate: 160, channels: 2, channel_layout: stereo, track: 1
+12:49:51.367: 
+12:49:51.560: ==== Recording Start ===============================================
+12:49:51.560: [mp4 output: 'adv_file_output'] Writing Hybrid MP4/MOV file 'C:/Users/Rajesh/Videos/2026-07-19 12-49-47.mp4'...
+12:49:53.106: [mp4 muxer: 'adv_file_output'] Flushing final fragment...
+12:49:53.107: [mp4 muxer: 'adv_file_output'] Number of fragments: 1
+12:49:53.109: [mp4 muxer: 'adv_file_output'] Full moov size: 2 KiB
+12:49:53.109: [mp4 muxer: 'adv_file_output'] Final mdat size: 165 KiB
+12:49:53.109: Output 'adv_file_output': stopping
+12:49:53.109: Output 'adv_file_output': Total frames output: 38
+12:49:53.109: Output 'adv_file_output': Total drawn frames: 46
+12:49:53.110: [mp4 output: 'adv_file_output'] Waiting for file writer to finish...
+12:49:53.112: ==== Recording Stop ================================================
+12:49:53.118: [mp4 output: 'adv_file_output'] File output complete. Finalization took 12 ms.
+12:49:53.764: >>> new qsv encoder
+12:49:53.764: [qsv encoder: 'advanced_video_recording'] settings:
+12:49:53.764: 	codec:          H.264
+12:49:53.764: 	rate_control:   CBR
+12:49:53.764: 	target_bitrate: 6000
+12:49:53.764: 	Lookahead Depth:60
+12:49:53.764: 	target_usage:   TU7
+12:49:53.764: 	profile:        main
+12:49:53.764: 	keyint:         2
+12:49:53.764: 	latency:        normal
+12:49:53.764: 	b-frames:       3
+12:49:53.764: 	fps_num:        30
+12:49:53.764: 	fps_den:        1
+12:49:53.764: 	width:          1080
+12:49:53.764: 	height:         1920
+12:49:53.764: [qsv encoder: 'advanced_video_recording'] debug info:
+12:49:54.957: 	surf:           Texture
+12:49:56.343: 	m_nSurfNum:     12
+12:49:56.370: 	m_nTaskPool:    4
+12:49:56.370: 	major:          2
+12:49:56.370: 	minor:          9
+12:49:56.371: ---------------------------------
+12:49:56.373: [FFmpeg aac encoder: 'Track1'] bitrate: 160, channels: 2, channel_layout: stereo, track: 1
+12:49:56.373: 
+12:49:56.464: ==== Recording Start ===============================================
+12:49:56.465: [mp4 output: 'adv_file_output'] Writing Hybrid MP4/MOV file 'C:/Users/Rajesh/Videos/2026-07-19 12-49-53.mp4'...
+12:50:21.551: [mp4 muxer: 'adv_file_output'] Flushing final fragment...
+12:50:21.551: [mp4 muxer: 'adv_file_output'] Number of fragments: 13
+12:50:21.552: [mp4 muxer: 'adv_file_output'] Full moov size: 14 KiB
+12:50:21.552: [mp4 muxer: 'adv_file_output'] Final mdat size: 17429 KiB
+12:50:21.552: Output 'adv_file_output': stopping
+12:50:21.552: Output 'adv_file_output': Total frames output: 742
+12:50:21.552: Output 'adv_file_output': Total drawn frames: 752
+12:50:21.552: [mp4 output: 'adv_file_output'] Waiting for file writer to finish...
+12:50:21.554: ==== Recording Stop ================================================
+12:50:21.559: [mp4 output: 'adv_file_output'] File output complete. Finalization took 7 ms.
+12:51:57.448: >>> new qsv encoder
+12:51:57.450: [qsv encoder: 'advanced_video_recording'] settings:
+12:51:57.450: 	codec:          H.264
+12:51:57.450: 	rate_control:   CBR
+12:51:57.450: 	target_bitrate: 6000
+12:51:57.450: 	Lookahead Depth:60
+12:51:57.450: 	target_usage:   TU7
+12:51:57.450: 	profile:        main
+12:51:57.450: 	keyint:         2
+12:51:57.450: 	latency:        normal
+12:51:57.450: 	b-frames:       3
+12:51:57.450: 	fps_num:        30
+12:51:57.450: 	fps_den:        1
+12:51:57.450: 	width:          1080
+12:51:57.450: 	height:         1920
+12:51:57.450: [qsv encoder: 'advanced_video_recording'] debug info:
+12:51:58.774: 	surf:           Texture
+12:52:00.397: 	m_nSurfNum:     12
+12:52:00.428: 	m_nTaskPool:    4
+12:52:00.428: 	major:          2
+12:52:00.428: 	minor:          9
+12:52:00.429: ---------------------------------
+12:52:00.429: [FFmpeg aac encoder: 'Track1'] bitrate: 160, channels: 2, channel_layout: stereo, track: 1
+12:52:00.429: 
+12:52:00.499: ==== Recording Start ===============================================
+12:52:00.499: [mp4 output: 'adv_file_output'] Writing Hybrid MP4/MOV file 'C:/Users/Rajesh/Videos/2026-07-19 12-51-57.mp4'...
+12:52:10.815: [mp4 muxer: 'adv_file_output'] Flushing final fragment...
+12:52:10.819: [mp4 muxer: 'adv_file_output'] Number of fragments: 5
+12:52:10.819: [mp4 muxer: 'adv_file_output'] Full moov size: 6 KiB
+12:52:10.819: [mp4 muxer: 'adv_file_output'] Final mdat size: 6615 KiB
+12:52:10.819: Output 'adv_file_output': stopping
+12:52:10.819: Output 'adv_file_output': Total frames output: 300
+12:52:10.819: Output 'adv_file_output': Total drawn frames: 309
+12:52:10.819: [mp4 output: 'adv_file_output'] Waiting for file writer to finish...
+12:52:10.821: ==== Recording Stop ================================================
+12:52:10.827: [mp4 output: 'adv_file_output'] File output complete. Finalization took 11 ms.
+12:52:41.941: >>> new qsv encoder
+12:52:41.941: [qsv encoder: 'advanced_video_recording'] settings:
+12:52:41.941: 	codec:          H.264
+12:52:41.941: 	rate_control:   CBR
+12:52:41.941: 	target_bitrate: 6000
+12:52:41.941: 	Lookahead Depth:60
+12:52:41.941: 	target_usage:   TU7
+12:52:41.941: 	profile:        main
+12:52:41.941: 	keyint:         2
+12:52:41.941: 	latency:        normal
+12:52:41.941: 	b-frames:       3
+12:52:41.941: 	fps_num:        30
+12:52:41.941: 	fps_den:        1
+12:52:41.941: 	width:          1080
+12:52:41.941: 	height:         1920
+12:52:41.941: [qsv encoder: 'advanced_video_recording'] debug info:
+12:52:43.228: 	surf:           Texture
+12:52:45.076: 	m_nSurfNum:     12
+12:52:45.082: 	m_nTaskPool:    4
+12:52:45.082: 	major:          2
+12:52:45.082: 	minor:          9
+12:52:45.082: ---------------------------------
+12:52:45.083: [FFmpeg aac encoder: 'Track1'] bitrate: 160, channels: 2, channel_layout: stereo, track: 1
+12:52:45.083: 
+12:52:45.179: ==== Recording Start ===============================================
+12:52:45.180: [mp4 output: 'adv_file_output'] Writing Hybrid MP4/MOV file 'C:/Users/Rajesh/Videos/2026-07-19 12-52-41.mp4'...
+12:53:10.505: [mp4 muxer: 'adv_file_output'] Flushing final fragment...
+12:53:10.505: [mp4 muxer: 'adv_file_output'] Number of fragments: 13
+12:53:10.505: [mp4 muxer: 'adv_file_output'] Full moov size: 15 KiB
+12:53:10.505: [mp4 muxer: 'adv_file_output'] Final mdat size: 17648 KiB
+12:53:10.505: Output 'adv_file_output': stopping
+12:53:10.505: Output 'adv_file_output': Total frames output: 751
+12:53:10.505: Output 'adv_file_output': Total drawn frames: 758 (760 attempted)
+12:53:10.506: Output 'adv_file_output': Number of lagged frames due to rendering lag/stalls: 2 (0.3%)
+12:53:10.506: [mp4 output: 'adv_file_output'] Waiting for file writer to finish...
+12:53:10.506: Video stopped, number of skipped frames due to encoding lag: 2/760 (0.3%)
+12:53:10.507: [mp4 output: 'adv_file_output'] File output complete. Finalization took 2 ms.
+12:53:10.507: ==== Recording Stop ================================================
+13:01:25.187: >>> new qsv encoder
+13:01:25.187: [qsv encoder: 'advanced_video_recording'] settings:
+13:01:25.187: 	codec:          H.264
+13:01:25.187: 	rate_control:   CBR
+13:01:25.187: 	target_bitrate: 6000
+13:01:25.187: 	Lookahead Depth:60
+13:01:25.187: 	target_usage:   TU7
+13:01:25.187: 	profile:        main
+13:01:25.187: 	keyint:         2
+13:01:25.187: 	latency:        normal
+13:01:25.187: 	b-frames:       3
+13:01:25.187: 	fps_num:        30
+13:01:25.187: 	fps_den:        1
+13:01:25.187: 	width:          1080
+13:01:25.187: 	height:         1920
+13:01:25.187: [qsv encoder: 'advanced_video_recording'] debug info:
+13:01:26.158: 	surf:           Texture
+13:01:27.307: 	m_nSurfNum:     12
+13:01:27.313: 	m_nTaskPool:    4
+13:01:27.314: 	major:          2
+13:01:27.314: 	minor:          9
+13:01:27.314: ---------------------------------
+13:01:27.315: [FFmpeg aac encoder: 'Track1'] bitrate: 160, channels: 2, channel_layout: stereo, track: 1
+13:01:27.315: 
+13:01:27.393: ==== Recording Start ===============================================
+13:01:27.394: [mp4 output: 'adv_file_output'] Writing Hybrid MP4/MOV file 'C:/Users/Rajesh/Videos/2026-07-19 13-01-25.mp4'...
+13:01:55.237: [mp4 muxer: 'adv_file_output'] Flushing final fragment...
+13:01:55.239: [mp4 muxer: 'adv_file_output'] Number of fragments: 14
+13:01:55.240: [mp4 muxer: 'adv_file_output'] Full moov size: 16 KiB
+13:01:55.241: [mp4 muxer: 'adv_file_output'] Final mdat size: 19485 KiB
+13:01:55.241: Output 'adv_file_output': stopping
+13:01:55.241: Output 'adv_file_output': Total frames output: 826
+13:01:55.241: Output 'adv_file_output': Total drawn frames: 835
+13:01:55.241: [mp4 output: 'adv_file_output'] Waiting for file writer to finish...
+13:01:55.243: ==== Recording Stop ================================================
+13:01:55.243: [mp4 output: 'adv_file_output'] File output complete. Finalization took 5 ms.
+13:04:49.963: ==== Shutting down ==================================================
+13:04:50.033: Deduplication logic stopped.
+13:04:50.034: WASAPI: Device 'Speaker (Realtek(R) Audio)' Terminated
+13:04:50.040: WASAPI: Device 'Microphone Array (Intel® Smart Sound Technology for Digital Microphones)' Terminated
+13:04:50.275: Tried to sort VolumeControl for 'Desktop Audio' but source is null
+13:04:50.276: Tried to sort VolumeControl for 'Mic/Aux' but source is null
+13:04:50.320: All scene data cleared
+13:04:50.321: ------------------------------------------------
+13:04:50.531: Tried to call obs_frontend_remove_event_callback with no callbacks!
+13:04:50.666: [obs-websocket] [obs_module_unload] Shutting down...
+13:04:50.667: Tried to call obs_frontend_remove_event_callback with no callbacks!
+13:04:50.667: [obs-websocket] [obs_module_unload] Finished shutting down.
+13:04:51.079: [Scripting] Total detached callbacks: 0
+13:04:51.129: Freeing OBS context data
+13:04:51.665: == Profiler Results =============================
+13:04:51.666: run_program_init: 7468.28 ms
+13:04:51.666:  ┣OBSApp::AppInit: 106.839 ms
+13:04:51.666:  ┃ ┗OBSApp::InitLocale: 7.574 ms
+13:04:51.666:  ┗OBSApp::OBSInit: 7168.25 ms
+13:04:51.666:    ┣obs_startup: 20.389 ms
+13:04:51.666:    ┗OBSBasic::OBSInit: 5782.57 ms
+13:04:51.666:      ┣OBSBasic::InitBasicConfig: 19.852 ms
+13:04:51.666:      ┣OBSBasic::ResetAudio: 0.582 ms
+13:04:51.666:      ┣OBSBasic::ResetVideo: 689.494 ms
+13:04:51.666:      ┃ ┗obs_init_graphics: 679.619 ms
+13:04:51.666:      ┃   ┗shader compilation: 374.11 ms
+13:04:51.666:      ┣OBSBasic::InitOBSCallbacks: 0.024 ms
+13:04:51.666:      ┣OBSBasic::InitHotkeys: 0.068 ms
+13:04:51.666:      ┣obs_load_all_modules2: 4260.97 ms
+13:04:51.666:      ┃ ┣obs_init_module(aja-output-ui.dll): 0.463 ms
+13:04:51.666:      ┃ ┣obs_init_module(aja.dll): 0.318 ms
+13:04:51.666:      ┃ ┣obs_init_module(coreaudio-encoder.dll): 6.59 ms
+13:04:51.666:      ┃ ┣obs_init_module(decklink-captions.dll): 0 ms
+13:04:51.666:      ┃ ┣obs_init_module(decklink-output-ui.dll): 0 ms
+13:04:51.666:      ┃ ┣obs_init_module(decklink.dll): 3.512 ms
+13:04:51.666:      ┃ ┣obs_init_module(frontend-tools.dll): 12.456 ms
+13:04:51.666:      ┃ ┣obs_init_module(image-source.dll): 0.05 ms
+13:04:51.666:      ┃ ┣obs_init_module(nv-filters.dll): 1.805 ms
+13:04:51.666:      ┃ ┣obs_init_module(obs-browser.dll): 1.197 ms
+13:04:51.666:      ┃ ┣obs_init_module(obs-ffmpeg.dll): 4.348 ms
+13:04:51.666:      ┃ ┣obs_init_module(obs-filters.dll): 0.108 ms
+13:04:51.666:      ┃ ┣obs_init_module(obs-nvenc.dll): 0.499 ms
+13:04:51.666:      ┃ ┃ ┗nvenc_check: 0.482 ms
+13:04:51.666:      ┃ ┣obs_init_module(obs-outputs.dll): 0.043 ms
+13:04:51.666:      ┃ ┣obs_init_module(obs-qsv11.dll): 1392.53 ms
+13:04:51.666:      ┃ ┣obs_init_module(obs-text.dll): 6.386 ms
+13:04:51.666:      ┃ ┣obs_init_module(obs-transitions.dll): 0.027 ms
+13:04:51.666:      ┃ ┣obs_init_module(obs-vst.dll): 0.03 ms
+13:04:51.666:      ┃ ┣obs_init_module(obs-webrtc.dll): 0.026 ms
+13:04:51.666:      ┃ ┣obs_init_module(obs-websocket.dll): 42.488 ms
+13:04:51.666:      ┃ ┣obs_init_module(obs-x264.dll): 0.004 ms
+13:04:51.666:      ┃ ┣obs_init_module(rtmp-services.dll): 17.637 ms
+13:04:51.666:      ┃ ┣obs_init_module(text-freetype2.dll): 6.569 ms
+13:04:51.666:      ┃ ┣obs_init_module(vlc-video.dll): 0.363 ms
+13:04:51.666:      ┃ ┣obs_init_module(win-capture.dll): 21.94 ms
+13:04:51.666:      ┃ ┣obs_init_module(win-dshow.dll): 28.555 ms
+13:04:51.666:      ┃ ┣obs_init_module(win-wasapi.dll): 2.479 ms
+13:04:51.666:      ┃ ┗reset_win32_symbol_paths: 0.606 ms
+13:04:51.666:      ┣OBSBasic::InitService: 4.882 ms
+13:04:51.666:      ┣OBSBasic::ResetOutputs: 1.059 ms
+13:04:51.666:      ┣OBSBasic::CreateHotkeys: 0.083 ms
+13:04:51.666:      ┣OBSBasic::InitPrimitives: 0.175 ms
+13:04:51.666:      ┗OBSBasic::Load: 225.419 ms
+13:04:51.666: obs_hotkey_thread(25 ms): min=0.004 ms, median=0.028 ms, max=612.541 ms, 99th percentile=46.236 ms, 98.6636% below 25 ms
+13:04:51.666: audio_thread(Audio): min=0.005 ms, median=0.255 ms, max=512.82 ms, 99th percentile=40.879 ms
+13:04:51.666:  ┗receive_audio: min=0.004 ms, median=1.151 ms, max=16.882 ms, 99th percentile=8.564 ms, 0.0954048 calls per parent call
+13:04:51.667:    ┣buffer_audio: min=0.001 ms, median=0.004 ms, max=0.451 ms, 99th percentile=0.058 ms
+13:04:51.667:    ┗do_encode: min=0.029 ms, median=1.133 ms, max=14.824 ms, 99th percentile=8.549 ms
+13:04:51.667:      ┣encode(Track1): min=0.028 ms, median=1.064 ms, max=14.808 ms, 99th percentile=8.327 ms
+13:04:51.667:      ┗send_packet: min=0.002 ms, median=0.038 ms, max=12.384 ms, 99th percentile=0.489 ms
+13:04:51.667: obs_graphics_thread(33.3333 ms): min=0.089 ms, median=6.801 ms, max=723.549 ms, 99th percentile=159.888 ms, 90.5813% below 33.333 ms
+13:04:51.667:  ┣tick_sources: min=0.001 ms, median=0.027 ms, max=210.006 ms, 99th percentile=2.61 ms
+13:04:51.667:  ┣output_frame: min=0.077 ms, median=2.676 ms, max=525.02 ms, 99th percentile=83.961 ms
+13:04:51.667:  ┃ ┗gs_context(video->graphics): min=0.077 ms, median=2.635 ms, max=524.151 ms, 99th percentile=81.659 ms
+13:04:51.667:  ┃   ┣render_video: min=0.017 ms, median=0.501 ms, max=329.49 ms, 99th percentile=28.933 ms
+13:04:51.667:  ┃   ┃ ┣render_main_texture: min=0.01 ms, median=0.317 ms, max=329.472 ms, 99th percentile=26.954 ms
+13:04:51.667:  ┃   ┃ ┣render_convert_texture: min=0.025 ms, median=0.158 ms, max=18.925 ms, 99th percentile=6.662 ms, 0.112048 calls per parent call
+13:04:51.667:  ┃   ┃ ┗output_gpu_encoders: min=0 ms, median=0.309 ms, max=25.681 ms, 99th percentile=11.799 ms, 0.112048 calls per parent call
+13:04:51.667:  ┃   ┗gs_flush: min=0.015 ms, median=0.776 ms, max=523.68 ms, 99th percentile=48.323 ms
+13:04:51.667:  ┗render_displays: min=0 ms, median=1.82 ms, max=358.655 ms, 99th percentile=78.627 ms
+13:04:51.668: obs_gpu_encode_thread(33.3333 ms): min=0.65 ms, median=1.636 ms, max=26.446 ms, 99th percentile=26.446 ms, 100% below 33.333 ms
+13:04:51.668:  ┣gpu_encode_frame: min=0.617 ms, median=1.479 ms, max=22.878 ms, 99th percentile=22.878 ms
+13:04:51.668:  ┗send_packet: min=0.008 ms, median=0.026 ms, max=12.278 ms, 99th percentile=12.278 ms, 0.829787 calls per parent call
+13:04:51.668: obs_gpu_encode_thread(33.3333 ms): min=0.599 ms, median=1.507 ms, max=36.103 ms, 99th percentile=10.741 ms, 99.8668% below 33.333 ms
+13:04:51.668:  ┣gpu_encode_frame: min=0.582 ms, median=1.416 ms, max=36.057 ms, 99th percentile=8.474 ms
+13:04:51.668:  ┗send_packet: min=0.005 ms, median=0.019 ms, max=8.156 ms, 99th percentile=0.55 ms
+13:04:51.668: obs_gpu_encode_thread(33.3333 ms): min=0.48 ms, median=2.145 ms, max=13.017 ms, 99th percentile=10.326 ms, 100% below 33.333 ms
+13:04:51.668:  ┣gpu_encode_frame: min=0.465 ms, median=1.966 ms, max=12.938 ms, 99th percentile=10.146 ms
+13:04:51.668:  ┗send_packet: min=0.004 ms, median=0.057 ms, max=2.692 ms, 99th percentile=0.673 ms
+13:04:51.668: obs_gpu_encode_thread(33.3333 ms): min=0.472 ms, median=1.555 ms, max=23.259 ms, 99th percentile=10.123 ms, 100% below 33.333 ms
+13:04:51.668:  ┣gpu_encode_frame: min=0.466 ms, median=1.482 ms, max=23.23 ms, 99th percentile=8.779 ms
+13:04:51.668:  ┗send_packet: min=0.007 ms, median=0.023 ms, max=3.305 ms, 99th percentile=0.801 ms
+13:04:51.668: obs_gpu_encode_thread(33.3333 ms): min=0.571 ms, median=1.441 ms, max=12.504 ms, 99th percentile=7.567 ms, 100% below 33.333 ms
+13:04:51.668:  ┣gpu_encode_frame: min=0.545 ms, median=1.325 ms, max=12.346 ms, 99th percentile=7.492 ms
+13:04:51.668:  ┗send_packet: min=0.005 ms, median=0.06 ms, max=5.974 ms, 99th percentile=1.223 ms
+13:04:51.668: =================================================
+13:04:51.668: == Profiler Time Between Calls ==================
+13:04:51.668: obs_hotkey_thread(25 ms): min=23.712 ms, median=26.661 ms, max=817.131 ms, 23.4356% within ±2% of 25 ms (1.24068% lower, 75.3237% higher)
+13:04:51.669: obs_graphics_thread(33.3333 ms): min=0.313 ms, median=33.335 ms, max=751.245 ms, 30.7008% within ±2% of 33.333 ms (33.1114% lower, 36.1877% higher)
+13:04:51.669: obs_gpu_encode_thread(33.3333 ms): min=9.081 ms, median=32.586 ms, max=74.186 ms, 4.34783% within ±2% of 33.333 ms (52.1739% lower, 43.4783% higher)
+13:04:51.669: obs_gpu_encode_thread(33.3333 ms): min=3.699 ms, median=33.429 ms, max=68.093 ms, 5.73333% within ±2% of 33.333 ms (46.9333% lower, 47.3333% higher)
+13:04:51.669: obs_gpu_encode_thread(33.3333 ms): min=10.088 ms, median=32.837 ms, max=55.999 ms, 8.76623% within ±2% of 33.333 ms (49.3506% lower, 41.8831% higher)
+13:04:51.669: obs_gpu_encode_thread(33.3333 ms): min=1.638 ms, median=33.487 ms, max=90.127 ms, 6.71937% within ±2% of 33.333 ms (46.1133% lower, 47.1673% higher)
+13:04:51.669: obs_gpu_encode_thread(33.3333 ms): min=5.629 ms, median=33.091 ms, max=75.968 ms, 6.83453% within ±2% of 33.333 ms (48.3213% lower, 44.8441% higher)
+13:04:51.669: =================================================
+13:04:52.660: Number of memory leaks: 0
